@@ -1,0 +1,10 @@
+[project]
+name = "create-llm"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=1.24.0",
+    "matplotlib>=3.11.1",
+    "torch>=2.13.0",
+    "transformers>=5.14.1",
+]
